@@ -1,0 +1,252 @@
+0
+00:00:05,560 --> 00:00:06,920
+Let&#39;s summarize
+
+1
+00:00:06,929 --> 00:00:09,980
+what we have learned about statistical testing
+
+2
+00:00:09,980 --> 00:00:15,139
+through the z-test. We take a sample from a population
+
+3
+00:00:15,139 --> 00:00:19,810
+such as the blood pressure of one single person.
+
+4
+00:00:19,810 --> 00:00:23,609
+In the so-called null hypothesis
+
+5
+00:00:23,609 --> 00:00:27,230
+we assume that the sample was taken from
+
+6
+00:00:27,230 --> 00:00:30,519
+a population with a certain mean and
+
+7
+00:00:30,519 --> 00:00:35,400
+a certain standard deviation. By transforming
+
+8
+00:00:35,400 --> 00:00:39,120
+our variable X to Z,
+
+9
+00:00:39,120 --> 00:00:43,170
+the standard normal distribution, recall the formula, 
+
+10
+00:00:43,170 --> 00:00:47,050
+we can calculate how probable it would be
+
+11
+00:00:47,050 --> 00:00:50,300
+on repeated samplings to get
+
+12
+00:00:50,300 --> 00:00:53,820
+a measurement that deviates this much
+
+13
+00:00:53,820 --> 00:00:57,579
+or even more from the population mean.
+
+14
+00:00:57,579 --> 00:01:01,400
+This probability
+
+15
+00:01:01,480 --> 00:01:06,299
+is called the p-value and if the p-value is very low,
+
+16
+00:01:06,299 --> 00:01:09,810
+we may choose to reject the null hypothesis,
+
+17
+00:01:09,810 --> 00:01:14,289
+and assume that our sample belongs to a different distribution - 
+
+18
+00:01:14,289 --> 00:01:19,729
+the alternative distribution. But what if our sample were
+
+19
+00:01:19,729 --> 00:01:22,920
+a randomly selected group of people
+
+20
+00:01:22,920 --> 00:01:27,249
+instead of one person? We have measured their
+
+21
+00:01:27,249 --> 00:01:32,509
+blood pressure and calculated the mean blood pressure of the group.
+
+22
+00:01:32,509 --> 00:01:36,749
+Recall from the central limit theorem
+
+23
+00:01:36,749 --> 00:01:41,149
+that collecting the means from repeated samplings
+
+24
+00:01:41,149 --> 00:01:44,479
+will yield a sampling distribution.
+
+25
+00:01:44,479 --> 00:01:48,369
+The mean of the sampling distribution
+
+26
+00:01:48,369 --> 00:01:51,990
+is going to be similar to the population mean
+
+27
+00:01:51,990 --> 00:01:56,350
+but the standard deviation of the sampling distribution
+
+28
+00:01:56,350 --> 00:02:00,420
+will be smaller than the population standard deviation.
+
+29
+00:02:00,420 --> 00:02:05,549
+Furthermore the standard deviation of 
+
+30
+00:02:05,549 --> 00:02:08,880
+the sampling distribution will depend
+
+31
+00:02:08,880 --> 00:02:13,440
+on the sample size - also called N. 
+
+32
+00:02:13,480 --> 00:02:17,780
+In fact you can calculate
+
+33
+00:02:17,780 --> 00:02:22,380
+the standard deviation of the sampling distribution
+
+34
+00:02:22,380 --> 00:02:25,580
+by taking the standard deviation
+
+35
+00:02:25,580 --> 00:02:28,720
+of the population and dividing
+
+36
+00:02:28,720 --> 00:02:31,920
+by the square root of N (the sample size).
+
+37
+00:02:31,920 --> 00:02:35,160
+Look at
+
+38
+00:02:35,160 --> 00:02:38,900
+how this effects our Z test formula.
+
+39
+00:02:38,900 --> 00:02:41,950
+Our variable
+
+40
+00:02:41,980 --> 00:02:47,960
+is now the sample mean. We denote this x-bar (x̄). 
+
+41
+00:02:48,200 --> 00:02:49,960
+To transform
+
+42
+00:02:49,970 --> 00:02:53,280
+x-bar to Z, the first step
+
+43
+00:02:53,280 --> 00:02:56,730
+is to subtract with the population mean.
+
+44
+00:02:56,730 --> 00:03:01,740
+We denote this mu (μ). Secondly
+
+45
+00:03:01,740 --> 00:03:05,260
+we divide by the standard deviation
+
+46
+00:03:05,260 --> 00:03:08,560
+of the sampling distribution and we now
+
+47
+00:03:08,560 --> 00:03:12,580
+know that this is the standard deviation
+
+48
+00:03:12,580 --> 00:03:15,590
+of the population. We denote this sigma (σ).
+
+49
+00:03:15,590 --> 00:03:18,720
+Divided by the square root of N.
+
+50
+00:03:18,720 --> 00:03:22,310
+We have now
+
+51
+00:03:22,310 --> 00:03:25,670
+transformed our measurement to Z.
+
+52
+00:03:25,670 --> 00:03:29,670
+This allows us again to lookup
+
+53
+00:03:29,670 --> 00:03:33,170
+how common it would be on repeated samplings
+
+54
+00:03:33,170 --> 00:03:36,800
+to get the mean differing this much
+
+55
+00:03:36,800 --> 00:03:43,800
+or even more from the population mean. You have now seen the difference
+
+56
+00:03:44,650 --> 00:03:48,060
+between a Z-test for a single observation
+
+57
+00:03:48,060 --> 00:03:51,060
+and a Z-test for a sample mean.
+
+58
+00:03:51,060 --> 00:03:55,069
+By looking at the formula for the Z test
+
+59
+00:03:55,069 --> 00:03:58,880
+you will realize that the Z-test is
+
+60
+00:03:58,880 --> 00:04:02,200
+only applicable when both
+
+61
+00:04:02,200 --> 00:04:05,220
+the mean and the standard deviation
+
+62
+00:04:05,220 --> 00:04:07,480
+of the population are known.
+

@@ -1,0 +1,500 @@
+0
+00:00:05,400 --> 00:00:09,780
+You should watch this video if you need to learn about
+
+1
+00:00:09,780 --> 00:00:12,929
+variable types, scale types,
+
+2
+00:00:12,929 --> 00:00:16,129
+and methods to summarize
+
+3
+00:00:16,129 --> 00:00:20,490
+a dataset with a handful of numbers or a graph.
+
+4
+00:00:20,490 --> 00:00:24,289
+I imagine that you have a dataset
+
+5
+00:00:24,289 --> 00:00:29,699
+at hand that you need to describe. This video
+
+6
+00:00:29,699 --> 00:00:33,200
+will walk you through a number of useful
+
+7
+00:00:33,200 --> 00:00:38,200
+working steps. You start by figuring out
+
+8
+00:00:38,200 --> 00:00:44,510
+what type of variable you have. Variables come
+
+9
+00:00:44,510 --> 00:00:48,360
+in different flavors. They can be
+
+10
+00:00:48,360 --> 00:00:52,239
+qualitative, also called
+
+11
+00:00:52,239 --> 00:00:56,050
+categorical. Think about the variable
+
+12
+00:00:56,050 --> 00:00:59,489
+occupation: it can take values
+
+13
+00:00:59,489 --> 00:01:03,140
+such as nurse, teacher,
+
+14
+00:01:03,140 --> 00:01:07,300
+painter. You will recognize this
+
+15
+00:01:07,360 --> 00:01:10,520
+as a qualitative variable
+
+16
+00:01:10,520 --> 00:01:15,259
+because there is no obvious way of ordering   the values
+
+17
+00:01:15,259 --> 00:01:21,560
+that the variable can take. Variables can be
+
+18
+00:01:21,560 --> 00:01:24,600
+quantitative and as such
+
+19
+00:01:24,600 --> 00:01:30,540
+discrete or continuous. Think about
+
+20
+00:01:30,540 --> 00:01:34,350
+the variable: number of children in a family.
+
+21
+00:01:34,350 --> 00:01:39,299
+You will recognize this as a discrete variable.
+
+22
+00:01:39,299 --> 00:01:42,540
+It&#39;s because it can take
+
+23
+00:01:42,540 --> 00:01:46,149
+only certain values. You can have
+
+24
+00:01:46,149 --> 00:01:50,000
+two children or three children
+
+25
+00:01:50,000 --> 00:01:57,000
+but there is no value in between. A quantitative variable can also be
+
+26
+00:01:57,049 --> 00:02:00,780
+continuous. Think about body weight -
+
+27
+00:02:00,780 --> 00:02:05,009
+you realize that this is a continuous variable
+
+28
+00:02:05,009 --> 00:02:08,129
+because in between any two
+
+29
+00:02:08,128 --> 00:02:11,610
+values such as 80 kilogram
+
+30
+00:02:11,610 --> 00:02:16,129
+and 81 kilogram you will always be able to find
+
+31
+00:02:16,129 --> 00:02:20,709
+a value in between, such as 80.5 kilogram.
+
+32
+00:02:20,709 --> 00:02:24,470
+When you summarize
+
+33
+00:02:24,470 --> 00:02:27,489
+a large dataset with a handful of numbers
+
+34
+00:02:27,489 --> 00:02:32,470
+or a graph, you need to think about how your variable fits
+
+35
+00:02:32,470 --> 00:02:36,280
+with types of scales, also called
+
+36
+00:02:36,280 --> 00:02:42,459
+levels of measurement. Think about the qualitative variable I mentioned before:
+
+37
+00:02:42,459 --> 00:02:46,099
+occupation. Measurements
+
+38
+00:02:46,099 --> 00:02:50,230
+of this variable can be displayed
+
+39
+00:02:50,230 --> 00:02:53,269
+on nominal scale, a scale of
+
+40
+00:02:53,269 --> 00:02:56,760
+names. A bar plot
+
+41
+00:02:56,760 --> 00:03:00,739
+is a useful visualization of this kind of data
+
+42
+00:03:00,739 --> 00:03:05,159
+especially when you want to compare which of the classes
+
+43
+00:03:05,159 --> 00:03:08,930
+or values are larger than the others.
+
+44
+00:03:08,930 --> 00:03:13,050
+On the other hand if it&#39;s more important
+
+45
+00:03:13,050 --> 00:03:16,050
+to describe the proportion of
+
+46
+00:03:16,050 --> 00:03:20,970
+one variable value compared to the grand total
+
+47
+00:03:20,970 --> 00:03:27,970
+a pie chart can be more useful. If the number of classes is not
+
+48
+00:03:28,659 --> 00:03:31,920
+very large a table can be a good
+
+49
+00:03:31,920 --> 00:03:36,590
+display of the data. It&#39;s difficult to summarize
+
+50
+00:03:36,590 --> 00:03:40,120
+data on a nominal scale, but
+
+51
+00:03:40,120 --> 00:03:43,230
+if one value dominates over the others
+
+52
+00:03:43,230 --> 00:03:46,340
+it can be useful to report the mode,
+
+53
+00:03:46,340 --> 00:03:49,709
+simply the most common value:
+
+54
+00:03:49,709 --> 00:03:54,409
+nurse. The next level
+
+55
+00:03:54,409 --> 00:03:57,659
+of measurement is the ordinal scale.
+
+56
+00:03:57,659 --> 00:04:02,799
+Your variable could be ratings of restaurants
+
+57
+00:04:02,799 --> 00:04:07,569
+or student grades. The variable could
+
+58
+00:04:07,569 --> 00:04:11,010
+assume values such as: bad,
+
+59
+00:04:11,010 --> 00:04:14,890
+acceptable, good, excellent.
+
+60
+00:04:14,890 --> 00:04:18,470
+Clearly there is a natural order
+
+61
+00:04:18,470 --> 00:04:21,609
+to these values, so that
+
+62
+00:04:21,608 --> 00:04:25,080
+acceptable would be between
+
+63
+00:04:25,080 --> 00:04:28,590
+bad and good, but
+
+64
+00:04:28,590 --> 00:04:33,560
+interval doesn&#39;t make sense, so you could never
+
+65
+00:04:33,560 --> 00:04:36,660
+state something such as
+
+66
+00:04:36,660 --> 00:04:40,100
+&quot;good is twice as good as
+
+67
+00:04:40,100 --> 00:04:46,650
+acceptable&quot;. It&#39;s very common to report this kind of data
+
+68
+00:04:46,650 --> 00:04:51,370
+using a bar plot.
+
+69
+00:04:51,370 --> 00:04:55,550
+You can describe the centrality of your data
+
+70
+00:04:55,550 --> 00:04:59,440
+using the mode,
+
+71
+00:04:59,440 --> 00:05:03,240
+the most common value of the variable,
+
+72
+00:05:03,240 --> 00:05:08,870
+or the median, the value that separates your dataset
+
+73
+00:05:08,870 --> 00:05:15,139
+into equally large parts
+
+74
+00:05:15,139 --> 00:05:19,120
+you can also describe how your measurement are spread.
+
+75
+00:05:19,120 --> 00:05:23,650
+You could report the range
+
+76
+00:05:23,650 --> 00:05:29,229
+it&#39;s the lowest value and the highest value
+
+77
+00:05:29,229 --> 00:05:32,360
+measured for your variable.
+
+78
+00:05:32,360 --> 00:05:36,000
+All restaurants were rated between good
+
+79
+00:05:36,000 --> 00:05:41,789
+and excellent.
+
+80
+00:05:41,789 --> 00:05:45,070
+If your variable is temperature
+
+81
+00:05:45,070 --> 00:05:48,660
+measured in celsius or farenheit
+
+82
+00:05:48,660 --> 00:05:52,440
+then interval make sense.
+
+83
+00:05:52,440 --> 00:05:55,500
+The distance between 10 degrees
+
+84
+00:05:55,500 --> 00:05:59,840
+and 11 degrees is equal to the distance between
+
+85
+00:05:59,840 --> 00:06:03,490
+20 and 21 degrees.
+
+86
+00:06:03,490 --> 00:06:09,330
+Your data is on interval scale.
+
+87
+00:06:09,330 --> 00:06:13,180
+You could have chosen to report your temperature data
+
+88
+00:06:13,180 --> 00:06:17,630
+using the Kelvin scale.
+
+89
+00:06:17,630 --> 00:06:23,250
+Kelvin has a point 0 that makes sense.
+
+90
+00:06:23,250 --> 00:06:28,430
+0 kelvin means no thermal motion.
+
+91
+00:06:28,430 --> 00:06:31,539
+That&#39;s why it makes sense to say
+
+92
+00:06:31,539 --> 00:06:34,819
+that 20 Kelvin
+
+93
+00:06:34,819 --> 00:06:41,590
+is twice as much as 10.
+
+94
+00:06:41,590 --> 00:06:45,720
+Here your data is on ratio scale,
+
+95
+00:06:45,720 --> 00:06:51,880
+the richest level of measurement.
+
+96
+00:06:51,880 --> 00:06:55,860
+Interval and ratio scale data
+
+97
+00:06:55,860 --> 00:07:00,840
+can be summarized using a histogram
+
+98
+00:07:00,840 --> 00:07:04,780
+or a box plot.
+
+99
+00:07:04,780 --> 00:07:08,470
+You can report the mode also for
+
+100
+00:07:08,470 --> 00:07:12,729
+interval and ratio scale data
+
+101
+00:07:12,729 --> 00:07:16,460
+and you can calculate the median
+
+102
+00:07:16,460 --> 00:07:19,990
+and the mean.
+
+103
+00:07:19,990 --> 00:07:23,630
+If your data is symmetrical
+
+104
+00:07:23,630 --> 00:07:27,139
+and lacks extreme values then
+
+105
+00:07:27,139 --> 00:07:32,110
+the mean, median and mode are going to be similar.
+
+106
+00:07:32,110 --> 00:07:35,889
+In this case you can report the mean
+
+107
+00:07:35,889 --> 00:07:39,940
+and the standard deviation for your data.
+
+108
+00:07:39,940 --> 00:07:44,080
+If your data is
+
+109
+00:07:44,080 --> 00:07:48,520
+skewed and has extreme values
+
+110
+00:07:48,520 --> 00:07:53,660
+there will be a difference between the mean and the median.
+
+111
+00:07:53,660 --> 00:07:59,620
+In this case, avoid presenting the mean and standard deviation.
+
+112
+00:07:59,620 --> 00:08:02,949
+Instead you should go for the median
+
+113
+00:08:02,949 --> 00:08:09,949
+and maybe the range for the spread.
+
+114
+00:08:10,200 --> 00:08:15,050
+Let&#39;s revisit the ordinal scale once again.
+
+115
+00:08:15,050 --> 00:08:18,169
+If your data is on interval scale
+
+116
+00:08:18,169 --> 00:08:21,389
+or ratio scale you can always
+
+117
+00:08:21,389 --> 00:08:25,169
+rank your measurements, and now you are back in the
+
+118
+00:08:25,169 --> 00:08:29,690
+ordinal scale. That&#39;s actually what you do
+
+119
+00:08:29,690 --> 00:08:34,080
+if you report the median, because calculating the median
+
+120
+00:08:34,080 --> 00:08:40,500
+requires ranking your data.
+
+121
+00:08:40,500 --> 00:08:44,450
+Now you have learned how variable type,
+
+122
+00:08:44,450 --> 00:08:48,810
+scale type, and distribution
+
+123
+00:08:48,810 --> 00:08:52,709
+decides how your data can be summarized
+
+124
+00:08:52,709 --> 00:08:54,209
+using numbers or graphs.
+

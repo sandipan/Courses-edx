@@ -1,0 +1,452 @@
+0
+00:00:05,130 --> 00:00:09,920
+When a population is known to follow the normal distribution
+
+1
+00:00:09,920 --> 00:00:12,940
+you just need to know the mean
+
+2
+00:00:12,940 --> 00:00:16,190
+and the standard deviation and now
+
+3
+00:00:16,190 --> 00:00:19,949
+you can draw a graph showing the whole population.
+
+4
+00:00:19,949 --> 00:00:23,600
+Remember that there are many
+
+5
+00:00:23,699 --> 00:00:28,310
+normal distributions, all with a specific mean
+
+6
+00:00:28,310 --> 00:00:32,210
+and a specific standard deviation. How
+
+7
+00:00:32,210 --> 00:00:35,550
+tall are Swedish men? On average
+
+8
+00:00:35,550 --> 00:00:40,430
+182 centimeters, with the standard deviation
+
+9
+00:00:40,430 --> 00:00:45,700
+of seven centimetres. What is the world population
+
+10
+00:00:45,700 --> 00:00:49,460
+blood pressure? On average ninety,
+
+11
+00:00:49,460 --> 00:00:52,750
+with a standard deviation of 10.
+
+12
+00:00:52,750 --> 00:00:56,280
+You can often see
+
+13
+00:00:56,280 --> 00:00:59,699
+this kind of annotation. Let&#39;s say
+
+14
+00:00:59,699 --> 00:01:04,500
+we denote blood pressure with X. It&#39;s normally distributed
+
+15
+00:01:04,500 --> 00:01:10,210
+therefore the tilde (~) and N. And between parentheses
+
+16
+00:01:10,210 --> 00:01:13,900
+we write 90 for the mean and
+
+17
+00:01:13,900 --> 00:01:19,409
+10 for the standard deviation. 
+
+18
+00:01:19,409 --> 00:01:23,259
+Here is a graph of the world population
+
+19
+00:01:23,259 --> 00:01:27,290
+and their blood pressures. Imagine that
+
+20
+00:01:27,290 --> 00:01:31,180
+each person occupies an
+
+21
+00:01:31,180 --> 00:01:35,030
+equal space underneath this curve, so
+
+22
+00:01:35,030 --> 00:01:38,430
+all of you with blood pressure ninety
+
+23
+00:01:38,430 --> 00:01:44,780
+will be in the middle of this graph. How can we find
+
+24
+00:01:44,780 --> 00:01:48,560
+the number of persons at each value
+
+25
+00:01:48,560 --> 00:01:52,040
+for the blood pressure? Well, we can&#39;t
+
+26
+00:01:52,040 --> 00:01:56,140
+keep a table for each possible normal distribution.
+
+27
+00:01:56,140 --> 00:01:59,590
+Instead there is one table
+
+28
+00:01:59,590 --> 00:02:03,530
+for the so-called standard normal distribution
+
+29
+00:02:03,530 --> 00:02:08,660
+also called Z.
+
+30
+00:02:08,660 --> 00:02:11,750
+Z is normally distributed. It has
+
+31
+00:02:11,750 --> 00:02:16,270
+a mean of zero and a standard deviation
+
+32
+00:02:16,270 --> 00:02:19,379
+of one. The area
+
+33
+00:02:19,379 --> 00:02:24,129
+under the Z curve equals one for a very good reason:
+
+34
+00:02:24,129 --> 00:02:28,700
+it makes it easy to calculate probabilities.
+
+35
+00:02:28,700 --> 00:02:32,280
+So the probability that
+
+36
+00:02:32,280 --> 00:02:35,680
+I will pick a person that has any blood pressure
+
+37
+00:02:35,680 --> 00:02:39,420
+will be one. What
+
+38
+00:02:39,420 --> 00:02:42,870
+is the probability that I would pick a person
+
+39
+00:02:42,870 --> 00:02:46,069
+with a blood pressure 90 or higher?
+
+40
+00:02:46,069 --> 00:02:50,000
+Since 90 divides
+
+41
+00:02:50,000 --> 00:02:54,330
+the curve in two halves, the probability will be
+
+42
+00:02:54,330 --> 00:02:57,379
+50 percent. The
+
+43
+00:02:57,379 --> 00:03:05,500
+area under half of this curve equals 0.5.
+
+44
+00:03:06,500 --> 00:03:10,340
+It&#39;s easy to transform any
+
+45
+00:03:10,340 --> 00:03:13,580
+normally distributed variable to
+
+46
+00:03:13,580 --> 00:03:17,540
+the standard normal distribution as long as you know
+
+47
+00:03:17,540 --> 00:03:24,470
+the mean and the standard deviation of your variable. Start by subtracting
+
+48
+00:03:24,470 --> 00:03:27,680
+the mean from each measurement.
+
+49
+00:03:27,680 --> 00:03:31,340
+So, I&#39;m 190 centimetres tall
+
+50
+00:03:31,340 --> 00:03:36,000
+subtract 182 and I we get the value
+
+51
+00:03:36,000 --> 00:03:40,379
+8 centimeters. In the next step,
+
+52
+00:03:40,379 --> 00:03:45,030
+divide each value with the standard deviation
+
+53
+00:03:45,030 --> 00:03:50,510
+so 8 centimeters divided by 7 centimeters
+
+54
+00:03:50,510 --> 00:03:54,299
+will be approximately 1.14.
+
+55
+00:03:54,299 --> 00:03:58,540
+Notice how the unit centimeter
+
+56
+00:03:58,540 --> 00:04:02,049
+disappears in this operation.
+
+57
+00:04:02,049 --> 00:04:05,330
+So now
+
+58
+00:04:05,330 --> 00:04:08,790
+we have dropped the unit for the measurement
+
+59
+00:04:08,790 --> 00:04:11,860
+and instead we describe the
+
+60
+00:04:11,860 --> 00:04:14,900
+deviation from the mean using
+
+61
+00:04:14,900 --> 00:04:18,229
+standard deviation as the unit.
+
+62
+00:04:18,228 --> 00:04:23,229
+This is excellent, it allows us to take a sample
+
+63
+00:04:23,229 --> 00:04:27,090
+and then describe how much it deviates
+
+64
+00:04:27,090 --> 00:04:30,520
+from a hypothesized population,
+
+65
+00:04:30,520 --> 00:04:35,720
+the so-called null hypothesis.
+
+66
+00:04:35,720 --> 00:04:39,520
+By looking up the area under the Z curve
+
+67
+00:04:39,520 --> 00:04:45,810
+from your measurement and then further away from the mean
+
+68
+00:04:45,810 --> 00:04:48,970
+you will be able to tell how
+
+69
+00:04:48,970 --> 00:04:53,419
+common it would be to to take such a sample
+
+70
+00:04:53,419 --> 00:04:56,540
+or a more extreme sample. This
+
+71
+00:04:56,540 --> 00:05:02,780
+area is also referred to as the p-value.
+
+72
+00:05:02,780 --> 00:05:06,630
+If the sample deviates a lot from the mean
+
+73
+00:05:06,630 --> 00:05:10,830
+we are going to reject the null hypothesis
+
+74
+00:05:10,830 --> 00:05:14,539
+and state that this sample probably belongs
+
+75
+00:05:14,539 --> 00:05:18,949
+to some other distribution with a different mean.
+
+76
+00:05:18,949 --> 00:05:23,509
+This is called the alternative hypothesis.
+
+77
+00:05:23,509 --> 00:05:26,880
+A common choice is to reject
+
+78
+00:05:26,880 --> 00:05:30,470
+the null hypotheses if the p-value
+
+79
+00:05:30,470 --> 00:05:35,830
+is lower than 0.05.
+
+80
+00:05:35,830 --> 00:05:40,100
+This means that if you would make 100
+
+81
+00:05:40,100 --> 00:05:44,389
+samplings and those samplings are really from
+
+82
+00:05:44,389 --> 00:05:48,610
+the null hypothesis population
+
+83
+00:05:48,610 --> 00:05:52,610
+during your 100 samplings you will probably
+
+84
+00:05:52,610 --> 00:05:57,020
+on average reject your null hypothesis
+
+85
+00:05:57,020 --> 00:06:00,220
+five times although
+
+86
+00:06:00,220 --> 00:06:04,830
+the null hypothesis was true.
+
+87
+00:06:04,830 --> 00:06:09,860
+Using the Z distribution to decide whether a sample belongs
+
+88
+00:06:09,860 --> 00:06:13,660
+to a population or not is actually
+
+89
+00:06:13,660 --> 00:06:17,180
+a hypothesis test and as such
+
+90
+00:06:17,180 --> 00:06:21,660
+it&#39;s called the Z test.
+
+91
+00:06:21,660 --> 00:06:24,780
+What conditions need to be fulfilled
+
+92
+00:06:24,780 --> 00:06:28,160
+for you to use a Z test? 
+
+93
+00:06:28,160 --> 00:06:31,530
+Well, the test applies to
+
+94
+00:06:31,530 --> 00:06:36,020
+data on interval or ratio scale.
+
+95
+00:06:36,020 --> 00:06:41,080
+The population should follow the normal distribution
+
+96
+00:06:41,080 --> 00:06:44,360
+and you need to know the population mean
+
+97
+00:06:44,360 --> 00:06:48,460
+and standard deviation.
+
+98
+00:06:48,460 --> 00:06:53,580
+Only then you can use the formula to transform
+
+99
+00:06:53,580 --> 00:06:58,009
+your distribution to the Z distribution.
+
+100
+00:06:58,009 --> 00:07:02,610
+Secondly, you need to look at the null hypothesis of the Z test
+
+101
+00:07:02,610 --> 00:07:09,610
+and see if it matches the question you want to ask.
+
+102
+00:07:09,800 --> 00:07:13,979
+The null hypothesis asks whether
+
+103
+00:07:13,979 --> 00:07:17,020
+a sample belongs to
+
+104
+00:07:17,020 --> 00:07:20,740
+a population with a certain mean. So if your question
+
+105
+00:07:20,740 --> 00:07:25,210
+is about a mean, this might be a good choice.
+
+106
+00:07:25,210 --> 00:07:28,650
+If your question is about the median,
+
+107
+00:07:28,650 --> 00:07:32,330
+the variation or some other aspect
+
+108
+00:07:32,330 --> 00:07:37,770
+then you may have to go to a different test.
+
+109
+00:07:37,770 --> 00:07:42,979
+We talked about how to transform a normally distributed variable
+
+110
+00:07:42,979 --> 00:07:46,080
+to the Z variable. 
+
+111
+00:07:46,080 --> 00:07:49,960
+We talked about how and when this can be used
+
+112
+00:07:49,960 --> 00:07:51,360
+for hypothesis testing. 
+

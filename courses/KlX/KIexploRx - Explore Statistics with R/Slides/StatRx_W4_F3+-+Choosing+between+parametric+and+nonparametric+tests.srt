@@ -1,0 +1,364 @@
+0
+00:00:05,672 --> 00:00:06,451
+Let&#39;s look
+
+1
+00:00:06,451 --> 00:00:10,088
+at a few common cases of statistical testing
+
+2
+00:00:10,088 --> 00:00:13,705
+and how you can choose the appropriate method
+
+3
+00:00:13,705 --> 00:00:17,752
+for each case. Recall
+
+4
+00:00:17,752 --> 00:00:21,009
+that the choice of statistical method
+
+5
+00:00:21,009 --> 00:00:24,355
+depends on the question you want to ask,
+
+6
+00:00:24,355 --> 00:00:27,374
+and the structure of your data.
+
+7
+00:00:27,374 --> 00:00:32,259
+Imagine you have measured the blood pressure
+
+8
+00:00:32,259 --> 00:00:35,567
+of thirty persons in a control group
+
+9
+00:00:35,567 --> 00:00:41,112
+and thirty persons in a certain risk group for hypertension
+
+10
+00:00:41,112 --> 00:00:44,929
+the questions you really want to ask
+
+11
+00:00:44,929 --> 00:00:47,986
+is whether the mean blood pressure
+
+12
+00:00:47,986 --> 00:00:52,822
+differs in the populations that you have drawn samples from.
+
+13
+00:00:52,822 --> 00:00:56,829
+Let&#39;s look at the data structure.
+
+14
+00:00:56,829 --> 00:00:59,867
+Your data is clearly
+
+15
+00:00:59,867 --> 00:01:05,361
+on ratio scale. The sample size
+
+16
+00:01:05,361 --> 00:01:08,899
+30 is large enough for you
+
+17
+00:01:08,899 --> 00:01:12,635
+to assume that the sampling distribution
+
+18
+00:01:12,635 --> 00:01:18,361
+is normally distributed. Look at the
+
+19
+00:01:18,361 --> 00:01:21,597
+test formula for groupwise t-test.
+
+20
+00:01:21,597 --> 00:01:24,886
+In this formula you
+
+21
+00:01:24,886 --> 00:01:28,152
+compare means of two samples
+
+22
+00:01:28,152 --> 00:01:31,560
+to figure out if this is
+
+23
+00:01:31,560 --> 00:01:35,076
+large or a small difference. So
+
+24
+00:01:35,076 --> 00:01:38,403
+in this case a group wise t-test would be
+
+25
+00:01:38,403 --> 00:01:42,591
+ideal, but what if your sample size
+
+26
+00:01:42,591 --> 00:01:45,878
+were five persons and
+
+27
+00:01:45,878 --> 00:01:50,144
+you had no previous knowledge to
+
+28
+00:01:50,144 --> 00:01:53,950
+prove that your sample was normally distributed?
+
+29
+00:01:53,950 --> 00:01:58,148
+In this case you should stay on the safe side
+
+30
+00:01:58,148 --> 00:02:01,974
+and select a nonparametric alternative
+
+31
+00:02:01,974 --> 00:02:06,281
+to the groupwise T-test. The appropriate test
+
+32
+00:02:06,281 --> 00:02:09,867
+in this case would be the Wilcoxon test,
+
+33
+00:02:09,866 --> 00:02:15,144
+also called Mann--Whitney. For this test
+
+34
+00:02:15,144 --> 00:02:18,211
+it&#39;s enough even if you had
+
+35
+00:02:18,211 --> 00:02:21,359
+data only on ordinal scale.
+
+36
+00:02:21,359 --> 00:02:24,876
+So for instance if you only had
+
+37
+00:02:24,876 --> 00:02:28,463
+access to ranking of your subjects
+
+38
+00:02:28,463 --> 00:02:31,870
+from the lowest to the highest blood pressure,
+
+39
+00:02:31,870 --> 00:02:35,607
+this would be enough to calculate a Mann--Whitney test.
+
+40
+00:02:35,607 --> 00:02:40,043
+Imagine on the other hand
+
+41
+00:02:40,043 --> 00:02:44,549
+that you had measured the blood pressure of thirty persons.
+
+42
+00:02:44,549 --> 00:02:49,425
+Now you subject them to some kind of intervention.
+
+43
+00:02:49,425 --> 00:02:53,372
+After the intervention you measure
+
+44
+00:02:53,372 --> 00:02:58,987
+the blood pressure of each person again. In this case
+
+45
+00:02:58,987 --> 00:03:02,864
+you&#39;re not asking whether the group mean has
+
+46
+00:03:02,864 --> 00:03:06,401
+changed. Instead you collect
+
+47
+00:03:06,401 --> 00:03:09,608
+the individual change of each person
+
+48
+00:03:09,608 --> 00:03:14,025
+and then you calculate the mean of all the changes.
+
+49
+00:03:14,025 --> 00:03:18,041
+You want to ask if this mean
+
+50
+00:03:18,041 --> 00:03:22,168
+differs from zero. So
+
+51
+00:03:22,168 --> 00:03:26,095
+this strategy will allow you to detect
+
+52
+00:03:26,095 --> 00:03:29,981
+the effect of an intervention even
+
+53
+00:03:29,981 --> 00:03:34,228
+if the starting, or initial, values
+
+54
+00:03:34,228 --> 00:03:39,863
+of the subjects differed alot. This is often the case
+
+55
+00:03:39,863 --> 00:03:45,458
+in human studies. Look at the formula for the so-called
+
+56
+00:03:45,458 --> 00:03:49,755
+pairwise t-test. Here you can see
+
+57
+00:03:49,755 --> 00:03:53,062
+that you are 
+
+58
+00:03:53,062 --> 00:03:56,110
+asking whether the
+
+59
+00:03:56,110 --> 00:03:59,557
+mean difference differs from zero.
+
+60
+00:03:59,557 --> 00:04:03,034
+Also for the
+
+61
+00:04:03,034 --> 00:04:08,289
+paired t-test there is a nonparametric alternative.
+
+62
+00:04:08,289 --> 00:04:15,289
+You can use the Wilcoxon test. Imagine that you
+
+63
+00:04:15,933 --> 00:04:19,079
+have measured the blood pressure of
+
+64
+00:04:19,079 --> 00:04:23,316
+a control group and the blood pressure
+
+65
+00:04:23,316 --> 00:04:27,402
+of 3 experimental groups,
+
+66
+00:04:27,402 --> 00:04:32,958
+each of them subjected to a different intervention.
+
+67
+00:04:32,958 --> 00:04:36,886
+Here you cannot use the T-test or
+
+68
+00:04:36,886 --> 00:04:40,263
+the Mann-Whitney. You will have to use
+
+69
+00:04:40,263 --> 00:04:43,859
+the anova test, if
+
+70
+00:04:43,859 --> 00:04:47,717
+your data is normally distributed
+
+71
+00:04:47,717 --> 00:04:52,433
+and on interval or ratio scale.
+
+72
+00:04:52,433 --> 00:04:57,158
+If you cannot show that your data is normally distributed,
+
+73
+00:04:57,158 --> 00:05:01,145
+or if you only have access to ordinal scale data,
+
+74
+00:05:01,145 --> 00:05:04,372
+you will have to use the nonparametric
+
+75
+00:05:04,372 --> 00:05:10,097
+alternative: kruskal wallis test.
+
+76
+00:05:10,097 --> 00:05:13,804
+You have now seen examples that
+
+77
+00:05:13,804 --> 00:05:16,801
+for parametric tests
+
+78
+00:05:16,801 --> 00:05:20,409
+there is usually a nonparametric
+
+79
+00:05:20,409 --> 00:05:23,467
+alternative that you can use
+
+80
+00:05:23,467 --> 00:05:28,192
+if certain conditions don&#39;t apply.
+
+81
+00:05:28,192 --> 00:05:31,549
+So if you&#39;re not sure whether
+
+82
+00:05:31,549 --> 00:05:35,226
+conditions for a parametric test apply,
+
+83
+00:05:35,226 --> 00:05:39,942
+why not always use a non-parametric test?
+
+84
+00:05:39,942 --> 00:05:43,089
+Well the problem is that the
+
+85
+00:05:43,089 --> 00:05:46,697
+nonparametric tests typically have
+
+86
+00:05:46,697 --> 00:05:49,705
+lower statistical power.
+
+87
+00:05:49,705 --> 00:05:53,141
+This means that for you to prove
+
+88
+00:05:53,141 --> 00:05:56,578
+that there is a statistically significant difference
+
+89
+00:05:56,578 --> 00:06:00,205
+you would need to measure a larger difference.
+
+90
+00:06:00,205 --> 00:06:02,476
+Your test will be less sensitive.
+

@@ -1,0 +1,436 @@
+0
+00:00:05,190 --> 00:00:09,469
+In this video you will see how to calculate a
+
+1
+00:00:09,469 --> 00:00:13,139
+Wilcoxon test, a nonparametric alternative
+
+2
+00:00:13,139 --> 00:00:16,170
+to the t-test. You&#39;ll also get
+
+3
+00:00:16,170 --> 00:00:20,570
+a large number of examples where you can compare the behavior
+
+4
+00:00:20,570 --> 00:00:23,600
+of the wilcoxon and the t-test.
+
+5
+00:00:23,600 --> 00:00:30,060
+For this purpose I have invented some numbers
+
+6
+00:00:30,060 --> 00:00:33,070
+inspired by the publication
+
+7
+00:00:33,070 --> 00:00:37,660
+Differentiating dengue virus infection from scrub typhus in
+
+8
+00:00:37,660 --> 00:00:44,660
+thai adults with fever. So
+
+9
+00:00:45,100 --> 00:00:49,200
+what I have done is that I invented
+
+10
+00:00:49,200 --> 00:00:53,350
+a number of white blood cell counts
+
+11
+00:00:53,350 --> 00:00:57,829
+a few of them are for the patients with dengue fever,
+
+12
+00:00:57,829 --> 00:01:00,859
+and then the same number of counts
+
+13
+00:01:00,859 --> 00:01:05,570
+from patients with scrub typhus. The question is now:
+
+14
+00:01:05,570 --> 00:01:08,570
+can we use
+
+15
+00:01:08,570 --> 00:01:13,180
+this white blood cell count to distinguish between
+
+16
+00:01:13,180 --> 00:01:17,580
+the two diagnoses. So
+
+17
+00:01:17,580 --> 00:01:22,060
+let&#39;s start by inspecting the R documentation for the
+
+18
+00:01:22,060 --> 00:01:25,280
+Wilcoxon tests, Wilcoxon rank sum 
+
+19
+00:01:25,280 --> 00:01:30,680
+and the signed rank tests. So
+
+20
+00:01:30,680 --> 00:01:34,280
+here you can see that the test looks
+
+21
+00:01:34,280 --> 00:01:37,680
+quite a bit like the t-test, so you can
+
+22
+00:01:37,680 --> 00:01:42,130
+put in for instance two variables,
+
+23
+00:01:42,130 --> 00:01:45,670
+two vectors. You can choose between
+
+24
+00:01:45,670 --> 00:01:48,990
+the two-tailed, or the one-tailed test.
+
+25
+00:01:48,990 --> 00:01:52,250
+And you can choose between
+
+26
+00:01:52,250 --> 00:01:56,030
+and group-wise paired = FALSE, or a
+
+27
+00:01:56,030 --> 00:01:59,420
+pair-wise, paired = TRUE, test.
+
+28
+00:02:03,329 --> 00:02:06,939
+You can read about
+
+29
+00:02:06,939 --> 00:02:10,310
+the Wilcoxon rank-sum test and
+
+30
+00:02:10,310 --> 00:02:14,010
+and the Wilcoxon signed rank test,
+
+31
+00:02:14,010 --> 00:02:20,849
+for instance in Wikipedia. So let&#39;s calculate the Wilcoxon test
+
+32
+00:02:20,849 --> 00:02:24,480
+with our dengue fever and scrub typhus data.
+
+33
+00:02:24,480 --> 00:02:28,030
+For comparation I also want to add
+
+34
+00:02:28,030 --> 00:02:32,739
+the two-sample t-test for the same data
+
+35
+00:02:32,739 --> 00:02:36,080
+and let&#39;s see how we can interpret the result of
+
+36
+00:02:36,080 --> 00:02:41,459
+these tests. So for the Wilcoxon test,
+
+37
+00:02:41,459 --> 00:02:45,110
+you can see that the p-values
+
+38
+00:02:45,110 --> 00:02:49,670
+are 0.06 it means that
+
+39
+00:02:49,670 --> 00:02:54,019
+if we would have drawn these samples
+
+40
+00:02:54,019 --> 00:02:57,700
+from the same population meaning that
+
+41
+00:02:57,700 --> 00:03:01,010
+there is no difference in white blood cell count
+
+42
+00:03:01,010 --> 00:03:04,769
+between dengue fever and typhus patients
+
+43
+00:03:04,769 --> 00:03:08,299
+then the
+
+44
+00:03:08,299 --> 00:03:12,209
+probability that we would draw this kind of difference
+
+45
+00:03:12,209 --> 00:03:16,650
+in location shift is
+
+46
+00:03:16,650 --> 00:03:20,019
+6 percent so this is above
+
+47
+00:03:20,019 --> 00:03:24,030
+for instance the 5 percent limit so
+
+48
+00:03:24,030 --> 00:03:28,560
+usually you would not reject the null hypothesis
+
+49
+00:03:28,560 --> 00:03:33,190
+based on this result but as you can see
+
+50
+00:03:33,190 --> 00:03:37,220
+the p-value turned out different
+
+51
+00:03:37,220 --> 00:03:41,420
+using the two-sample t-test.
+
+52
+00:03:41,420 --> 00:03:45,530
+So since these data happen to be
+
+53
+00:03:45,530 --> 00:03:50,359
+roughly normally distributed in most cases
+
+54
+00:03:50,359 --> 00:03:53,620
+the t-test will have
+
+55
+00:03:53,620 --> 00:03:58,250
+higher statistical power than the Wilcoxon rank sum test.
+
+56
+00:03:58,250 --> 00:04:02,060
+So if we use the exact same
+
+57
+00:04:02,060 --> 00:04:07,299
+values to calculate the t-test we get the p-value 0.04
+
+58
+00:04:07,299 --> 00:04:10,880
+so if we were able to use
+
+59
+00:04:10,880 --> 00:04:17,410
+the t-test in this particular case, then we could reject the null hypothesis.
+
+60
+00:04:17,410 --> 00:04:20,889
+On a 5 percent level.
+
+61
+00:04:20,889 --> 00:04:24,400
+And then we could state
+
+62
+00:04:24,400 --> 00:04:28,780
+that we go for the alternative hypothesis that the true difference
+
+63
+00:04:28,780 --> 00:04:32,080
+in means is not equal to 0.
+
+64
+00:04:32,080 --> 00:04:35,410
+I re-wrote
+
+65
+00:04:35,410 --> 00:04:39,220
+the function that produces examples
+
+66
+00:04:39,220 --> 00:04:42,539
+of t-tests and
+
+67
+00:04:42,539 --> 00:04:45,680
+now I have a new function that also
+
+68
+00:04:45,680 --> 00:04:49,110
+calculates examples of t-tests
+
+69
+00:04:49,110 --> 00:04:52,750
+and Wilcoxon tests on the same data.
+
+70
+00:04:52,750 --> 00:04:56,849
+So here I read in this
+
+71
+00:04:56,849 --> 00:05:00,010
+new function. 
+
+72
+00:05:00,010 --> 00:05:03,680
+ttest.wilcox.examples() is the name of my new function
+
+73
+00:05:03,680 --> 00:05:09,150
+and if you happen to remember the function I wrote for producing examples
+
+74
+00:05:09,150 --> 00:05:10,070
+for t-tests
+
+75
+00:05:10,070 --> 00:05:13,080
+I have introduced a couple of changes here.
+
+76
+00:05:13,080 --> 00:05:16,729
+So one thing is that
+
+77
+00:05:16,729 --> 00:05:20,630
+when producing the numbers for this
+
+78
+00:05:20,630 --> 00:05:23,669
+function the examples I
+
+79
+00:05:23,669 --> 00:05:29,080
+remove the rounding function because I wanted to avoid to get
+
+80
+00:05:29,080 --> 00:05:32,229
+ties, identical numbers
+
+81
+00:05:32,229 --> 00:05:37,500
+in the groups. Okay so
+
+82
+00:05:37,500 --> 00:05:41,969
+I use the function
+
+83
+00:05:41,969 --> 00:05:43,410
+set.seed()
+
+84
+00:05:43,410 --> 00:05:46,450
+to enable you to get the exact same
+
+85
+00:05:46,450 --> 00:05:50,110
+result as me if you would like.
+
+86
+00:05:50,110 --> 00:05:55,010
+And then I run my function
+
+87
+00:05:55,010 --> 00:05:59,000
+so I get two random groups
+
+88
+00:05:59,000 --> 00:06:03,250
+and now we calculate a two-sample t-test
+
+89
+00:06:03,250 --> 00:06:06,570
+for these two groups.
+
+90
+00:06:06,570 --> 00:06:11,550
+You can see that the p-value turned out 0.04 in this case
+
+91
+00:06:11,550 --> 00:06:15,900
+so we can then reject the null hypothesis
+
+92
+00:06:15,900 --> 00:06:20,240
+using a t-test. As you can see
+
+93
+00:06:20,240 --> 00:06:23,950
+also in this case the Wilcoxon rank sum test
+
+94
+00:06:23,950 --> 00:06:27,480
+did not yield a
+
+95
+00:06:27,480 --> 00:06:31,350
+statistically significant result, so the p-value is
+
+96
+00:06:31,350 --> 00:06:34,450
+0.13 so this was
+
+97
+00:06:34,450 --> 00:06:37,450
+another example of a case
+
+98
+00:06:37,450 --> 00:06:40,630
+where the statistical power was
+
+99
+00:06:40,630 --> 00:06:44,930
+better in a two-sample t-test than in the Wilcoxon test.
+
+100
+00:06:44,930 --> 00:06:49,480
+There are, though, cases where the Wilcoxon test
+
+101
+00:06:49,480 --> 00:06:53,010
+will be more powerful. And not the least
+
+102
+00:06:53,010 --> 00:06:57,500
+there are many cases where you are not allowed to use a
+
+103
+00:06:57,500 --> 00:07:00,570
+t-test because you cannot
+
+104
+00:07:00,570 --> 00:07:04,310
+know enough about
+
+105
+00:07:04,310 --> 00:07:08,000
+the distribution of your data or that
+
+106
+00:07:08,000 --> 00:07:11,540
+the data
+
+107
+00:07:11,540 --> 00:07:14,980
+is on ordinal scale to begin with and then
+
+108
+00:07:14,980 --> 00:07:17,970
+in this case you will not be able to use the t-test.
+
